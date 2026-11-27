@@ -1,0 +1,39 @@
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-column-gap: 28px;
+    grid-row-gap: 32px;
+    padding: 100px 166px 120px 166px;
+}
+
+.services__cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 509px;
+    height: 293px;
+    overflow-x: clip;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.15);
+    padding: 35px 0px 0px 25px;
+}
+
+.services__cards h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.services__cards ul{
+    margin-block: 45px;
+}
+
+.services__cards li{
+    margin-block: 5px;
+    list-style: none;
+}
+
+.services__cards span{
+    margin-right: 5px;
+    color: #E8AA31;
+}

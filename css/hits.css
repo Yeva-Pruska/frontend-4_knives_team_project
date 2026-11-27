@@ -1,0 +1,108 @@
+.hits{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 166px 0px 166px;
+    justify-content: center;
+}
+
+.hits__textbox{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hits__textbox h2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.hits__textbox p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    color: rgba(20, 20, 20, 0.58);
+}
+
+.hits__textbox i{
+    color: #E8AA31;
+}
+
+.hits__cardscontainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    margin-block: 45px;
+}
+
+.hits__card{
+    width: 310px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.15);
+    padding: 10px 20px;
+}
+
+.hits__card h3{
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.hits__card__imgbox{
+    width: 270px;
+    height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hits__card__description{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: #ABABAB;
+}
+
+.hits__card__ratebox{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.ratebox__stars{
+    color: #E8AA31;
+}
+
+.hits__card__ratebox p {
+    color: #ABABAB;
+}
+
+.hits__card__price{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.hits__card__price p{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    margin: 0px;
+}
+
+.hits__card__price i{
+    color: #E8AA31;
+    font-size: 20px;
+}
+
+.cartbutton{
+    width: 270px;
+    height: 50px;
+    background-color: #E8AA31;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+}
+
