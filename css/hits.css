@@ -3,6 +3,7 @@
     flex-direction: column;
     padding: 0px 166px 0px 166px;
     justify-content: center;
+    margin-bottom: 165px;
 }
 
 .hits__textbox{
@@ -41,6 +42,7 @@
     width: 310px;
     box-shadow: 0 4px 12px rgb(0 0 0 / 0.15);
     padding: 10px 20px;
+    background-color: #fff;
 }
 
 .hits__card h3{

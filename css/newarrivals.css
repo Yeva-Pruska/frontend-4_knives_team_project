@@ -1,0 +1,41 @@
+.newarrivals{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 55px 166px 55px 166px;
+    background-image: url("../imgs/background.webp");
+    align-items: flex-start;
+}
+
+.newarrivals__textbox{
+    display: flex;
+    flex-direction: column;
+    width: 336px;
+}
+
+.newarrivals__textbox h2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 35px;
+}
+
+.newarrivals__textbox p{
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+    margin-bottom: 65px;
+}
+
+.newarrivals__textbox a{
+    text-decoration: none;
+    color: #E8AA31;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.newarrivals__cardcontainer{
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+}
