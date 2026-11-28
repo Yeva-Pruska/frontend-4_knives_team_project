@@ -1,0 +1,39 @@
+.hike{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 166px 0px 166px;
+    justify-content: center;
+    margin-block: 125px;
+}
+
+.hike__textbox{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hike__textbox h2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.hike__textbox p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    color: rgba(20, 20, 20, 0.58);
+}
+
+.hike__textbox i{
+    color: #E8AA31;
+}
+
+.hike__cardscontainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    margin-block: 45px;
+}
