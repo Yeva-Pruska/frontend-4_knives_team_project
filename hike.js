@@ -29,21 +29,20 @@ const cardHtml = (element) => `
 `;
 
 fetch("./knife-products.json")
-    .then(response => response.json())
-    .then(json => {
-        const filteredByType = json.filter(element => {
-            const filteredByType = json.filter(element => {
-                switch (element.type) {
-                    case "Аксесуар для заточування":
-                    case "Засіб для догляду":
-                    case "Туристичний інструмент":
-                    case "Складана пилка":
-                        hike.innerHTML += cardHtml(element);
-                        break;
-                }
-            });
-            const slicedCards = sortedByBonus.slice(0, 4);
-        });
+  .then(response => response.json())
+  .then(json => {
+
+    const filteredByType = json.filter(element => {
+      switch (element.type) {
+        case "Аксесуар для заточування":
+        case "Засіб для догляду":
+        case "Туристичний інструмент":
+          hike.innerHTML += cardHtml(element);
+          break;
+      }
     });
+    const slicedCards = sortedByBonus.slice(0, 4);
+  });
+
 
 
