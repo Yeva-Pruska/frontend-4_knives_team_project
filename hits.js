@@ -8,16 +8,16 @@ fetch("./knife-products.json")
 
         slicedCards.forEach(element => {
             hits.innerHTML += `
-        <div class="hits__card" data-id="${element.id}">
-        <div class="hits__card__imgbox">
+        <div class="card" data-id="${element.id}">
+        <div class="card__imgbox">
           <img src="${element.image}" alt="">
         </div>
           <h3>${element.name}</h3>
-            <div class="hits__card__description">
+            <div class="card__description">
               <p>${element.brand}</p>
               <p>${element.descriptionShort}</p>
             </div>
-            <div class="hits__card__ratebox">
+            <div class="card__ratebox">
               <div class="ratebox__stars">
                 <i class="bi bi-star-fill"></i>
                 <i class="bi bi-star-fill"></i>
@@ -27,7 +27,7 @@ fetch("./knife-products.json")
               </div>
             <p>${element.reviewsCount} відгуків</p>
             </div>
-            <div class="hits__card__price">
+            <div class="card__price">
               <p>${element.priceFormatted}</p>
               <i class="bi bi-heart"></i>
             </div>

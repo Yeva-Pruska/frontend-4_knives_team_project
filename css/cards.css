@@ -1,0 +1,69 @@
+.card{
+    width: 310px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.15);
+    padding: 10px 20px;
+    background-color: #fff;
+}
+
+.card h3{
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.card__imgbox{
+    width: 270px;
+    height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card__description{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: #ABABAB;
+}
+
+.card__ratebox{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.ratebox__stars{
+    color: #E8AA31;
+}
+
+.card__ratebox p {
+    color: #ABABAB;
+}
+
+.card__price{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.card__price p{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    margin: 0px;
+}
+
+.card__price i{
+    color: #E8AA31;
+    font-size: 20px;
+}
+
+.cartbutton{
+    width: 270px;
+    height: 50px;
+    background-color: #E8AA31;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+}
